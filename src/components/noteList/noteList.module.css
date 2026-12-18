@@ -1,0 +1,9 @@
+.noteList {
+  width: 100%;
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}

@@ -1,3 +1,4 @@
+import { ADD_NOTE, DELETE_NOTE, UPDATE_NOTE } from "../action";
 const initialState = {
   notes: [],
 };
